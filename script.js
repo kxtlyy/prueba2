@@ -17,6 +17,4 @@ formulario.addEventListener("submit", function (event) {
     formulario.reset();
 });
 
-
-const activo = document.querySelector('input[name="genero"]:checked');
-if (activo) activo.checked = false;
+const tarjetas=document.getElementById("tarjetas");
