@@ -88,8 +88,8 @@ function mostrarRegistros() {
          <p><strong>Genero:</strong> ${registro.genero}</p>
 
          <div class="acciones-registro">
-             <button type="button" onclick="eliminarRegistro(${indice})">Eliminar</button>
              <button type="button" onclick="editarRegistro(${indice})">Editar</button>
+             <button type="button" onclick="eliminarRegistro(${indice})">Eliminar</button>
          </div>
         `;
 
