@@ -35,6 +35,11 @@ button:hover{
     background-color: #516d5d;
 }
 
+.acciones-registro{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
 
 .tarjeta{
     width: 360px;
