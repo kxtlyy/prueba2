@@ -23,6 +23,57 @@
         <label for="telefono">Telefono:</label>
         <input type="tel" id="telefono" name="telefono" required>
 
+        <label for="Profesiones" >Elige una profesión:</label>
+        <select class="contenedor-select" id="Profesiones" name="Profesiones">
+          <option value="Ingenieria">Ninguna</option>
+          <option value="Ingenieria">Ingeniería y tecnología</option>
+          <option value="Diseño">Diseño y arquitectura</option>
+          <option value="Salud">Salud</option>
+          <option value="Ciencias">Ciencias sociales y jurídicas</option>
+          <option value="otro">otro</option>
+        </select>
+
+        <fieldset class="hobbies">
+          <legend>Elige tus hobbies</legend>
+          <small>Puedes elegir más de uno (o ninguno)</small>
+          <div class="hobbies-opciones">
+            <label class="hobby-opcion" for="hobby-deportes">
+              <input type="checkbox" id="hobby-deportes" name="Hobbies" value="Deportes">
+              <span>Deportes</span>
+            </label>
+            <label class="hobby-opcion" for="hobby-lectura">
+              <input type="checkbox" id="hobby-lectura" name="Hobbies" value="Lectura">
+              <span>Lectura</span>
+            </label>
+            <label class="hobby-opcion" for="hobby-viajes">
+              <input type="checkbox" id="hobby-viajes" name="Hobbies" value="Viajes">
+              <span>Viajes</span>
+            </label>
+            <label class="hobby-opcion" for="hobby-musica">
+              <input type="checkbox" id="hobby-musica" name="Hobbies" value="Música">
+              <span>Música</span>
+            </label>
+            <label class="hobby-opcion" for="hobby-baile">
+              <input type="checkbox" id="hobby-baile" name="Hobbies" value="Baile">
+              <span>Baile</span>
+            </label>
+            <label class="hobby-opcion" for="hobby-cocina">
+              <input type="checkbox" id="hobby-cocina" name="Hobbies" value="Cocina">
+              <span>Cocina</span>
+            </label>
+          </div>
+        </fieldset>
+        
+        <fieldset class="genero">
+          <legend>Selecciona tu género:</legend>
+          <div class="genero-opciones">
+            <label><input type="radio" id="Mujer" name="genero" value="Mujer" required> Femenino</label>
+            <label><input type="radio" id="Hombre" name="genero" value="Hombre" required> Masculino</label>
+            <label><input type="radio" id="Otro" name="genero" value="Otro" required> Otro</label>
+          </div>
+        </fieldset>
+        
+        
         <button type="submit" id="Enviar" >Enviar</button>
       </form>
     </main>

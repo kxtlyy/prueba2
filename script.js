@@ -2,6 +2,7 @@ const formulario = document.getElementById("Formulario");
 const nombre = document.getElementById("nombre");
 const correo = document.getElementById("email");
 const telefono = document.getElementById("telefono");
+const profesiones = document.getElementById("Profesiones");
 
 formulario.addEventListener("submit", function (event) {
     event.preventDefault();
@@ -15,3 +16,7 @@ formulario.addEventListener("submit", function (event) {
     alert("Formulario enviado");
     formulario.reset();
 });
+
+
+const activo = document.querySelector('input[name="genero"]:checked');
+if (activo) activo.checked = false;
