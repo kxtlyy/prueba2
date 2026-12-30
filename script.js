@@ -13,8 +13,51 @@ formulario.addEventListener("submit", function (event) {
         return;
     }
 
-    alert("Formulario enviado");
-    formulario.reset();
 });
 
-const tarjetas=document.getElementById("tarjetas");
+formulario.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+
+    const nombre = document.getElementById("nombre").value;
+    const correo = document.getElementById("email").value;
+    const telefono = document.getElementById("telefono").value;
+    const profesiones = document.getElementById("Profesiones").value;
+
+
+    const hobbiesSeleccionados = document.querySelectorAll('input[name="Hobbies"]:checked');
+
+    const hobbies = [];
+
+    hobbiesSeleccionados.forEach(function(hobby) {
+        hobbies.push(hobby.value);
+    });
+
+
+    const generoSeleccionado = document.querySelector('input[name="genero"]:checked');
+
+    const genero = generoSeleccionado ? generoSeleccionado.value : "";
+
+   
+    const datosFormulario = {
+        nombre: nombre,
+        correo: correo,
+        telefono: telefono,
+        profesion: profesiones,
+        hobbies: hobbies,
+        genero: genero
+    };
+
+    let registros = JSON.parse(localStorage.getItem("registros")) || [];
+
+
+    registros.push(datosFormulario);
+
+ 
+    localStorage.setItem("registros", JSON.stringify(registros));
+
+    alert("Formulario enviado correctamente.");
+
+
+    formulario.reset();
+});
